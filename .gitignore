@@ -1,0 +1,13 @@
+# --- Pour Cordova ---
+# Dossiers générés (On ne les push JAMAIS)
+platforms/
+plugins/
+node_modules/
+
+# Dossiers de build
+www/build/
+platforms_bak/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
